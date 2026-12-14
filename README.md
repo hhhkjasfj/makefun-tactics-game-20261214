@@ -1,10 +1,10 @@
 # Ashen Banner — Turn-Based Tactics
 
-[![make.fun · best-turn-based-tactics-game-20261214-1600](https://make.fun/badge/best-turn-based-tactics-game-20261214-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261214-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261214-1600)
-[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261214-1600/hhhkjasfj/makefun-tactics-game-20261214/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261214-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261214-1600)
-[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261214-1600/hhhkjasfj/makefun-tactics-game-20261214/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261214-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261214-1600)
+[![make.fun · best-turn-based-tactics-game-20261213-1600](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/hhhkjasfj/makefun-tactics-game-20261214/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/hhhkjasfj/makefun-tactics-game-20261214/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
 
-Built for the [make.fun bounty](https://make.fun/bounty/best-turn-based-tactics-game-20261214-1600).
+Built for the [make.fun bounty](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600).
 
 Four heroes — Ser Brann the Knight, Wren the Archer, Odile the Mage and Pell
 the Cleric — hold a 10×8 battlefield against five Ashen foes. A complete
